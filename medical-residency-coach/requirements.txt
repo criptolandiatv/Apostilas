@@ -1,0 +1,35 @@
+# Medical Residency Coach - Dependencies
+# =======================================
+# Prototipo 90 dias - Dependencias minimas
+
+# Core (sem dependencias externas para o prototipo)
+# O codigo foi escrito em Python puro para facilitar deploy
+
+# Opcional: Para producao, descomentar:
+# numpy>=1.24.0
+# pandas>=2.0.0
+# scikit-learn>=1.3.0
+# openai>=1.0.0
+# anthropic>=0.5.0
+
+# Para desenvolvimento:
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
+# black>=23.0.0
+# mypy>=1.0.0
+# ruff>=0.1.0
+
+# Para visualizacao (opcional):
+# matplotlib>=3.7.0
+# seaborn>=0.12.0
+# plotly>=5.15.0
+
+# Para API (quando implementar frontend):
+# fastapi>=0.100.0
+# uvicorn>=0.23.0
+# pydantic>=2.0.0
+
+# Para banco de dados:
+# sqlalchemy>=2.0.0
+# psycopg2-binary>=2.9.0
+# supabase>=1.0.0
